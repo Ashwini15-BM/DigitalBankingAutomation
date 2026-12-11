@@ -1,10 +1,9 @@
 
 package banking.tests;
 
-import Banking.base.BaseTest;
+import banking.tests.base.BaseTest;
 import Banking.pages.*;
 import Banking.utils.TestDataGenerator;
-import org.openqa.selenium.By;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 

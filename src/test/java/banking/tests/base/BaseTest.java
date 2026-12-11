@@ -1,5 +1,5 @@
 
-package Banking.base;
+package banking.tests.base;
 
 import Banking.utils.ConfigReader;
 import org.openqa.selenium.WebDriver;
