@@ -51,7 +51,7 @@ The framework covers the following banking functionalities:
 
 The screenshot below demonstrates the customer registration and login workflow.
 
-![Registration and Login Execution](screenshots/01-verifySuccessfulCustomerRegistrationAndLogin.png)
+![Registration and Login Execution](screenshots/01-verifySuccessfulCustomerRegistration.png)
 
 ## ⚙️ Jenkins CI/CD Integration
 
