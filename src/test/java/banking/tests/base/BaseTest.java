@@ -34,5 +34,10 @@ public class BaseTest {
         if (driver != null) {
             driver.quit();
         }
+
+
+    }
+    public WebDriver getDriver() {
+        return driver;
     }
 }

@@ -125,8 +125,7 @@ public class RegistrationTest extends BaseTest {
 
         System.out.println("=========================================");
 
-        FundTransferPage fundTransferPage =
-                new FundTransferPage(driver);
+        FundTransferPage fundTransferPage = new FundTransferPage(driver);
 
         fundTransferPage.openTransferPage();
         fundTransferPage.enterTransferAmount(transferAmount);
